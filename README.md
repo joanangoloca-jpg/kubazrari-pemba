@@ -1,2 +1,1 @@
-# kubazari-pemba
-e um mercado
+Na cidade de Pemba, existem muitos produtos disponíveis em lojas e negócios locais. No entanto, os consumidores têm dificuldades em saber onde encontrar determinados produtos, fazendo com que percam tempo à procura ou acabem por encomendá-los de outras cidades, mesmo quando estão disponíveis localmente.
